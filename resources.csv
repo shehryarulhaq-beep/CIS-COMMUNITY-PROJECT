@@ -1,4 +1,0 @@
-id,title,category,link,description
-R001,C++ Reference,Programming,https://en.cppreference.com,Standard library documentation
-R002,Pro Git Book,Version Control,https://git-scm.com/book,Free book on Git
-R003,Qt Documentation,GUI,https://doc.qt.io,Official Qt Widgets docs

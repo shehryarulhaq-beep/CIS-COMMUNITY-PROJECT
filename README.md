@@ -4,7 +4,7 @@ A desktop application written in **C++ with Qt 6 (Qt Widgets)**. It gives the CI
 see events, find learning resources, meet the teams, read announcements, search everything at once,
 and find contact and help information. Administrators can add new events from inside the app.
 
-**Team:** <Name 1>, <Name 2>, <Name 3>
+**Team:** SHEHRYAR UL HAQ , AFFAN FAISAL QURESHI, ABUZAR FAROOQI
 
 ## Features
 
@@ -18,7 +18,7 @@ and find contact and help information. Administrators can add new events from in
 | **Contact & Help** | Contact people and a short help guide. |
 | **About** | Credits. |
 
-## How to build and run
+## build and run
 
 **Requirements:** Qt 6 with Qt Creator (installed with the Qt Online Installer from qt.io), including CMake and a
 compiler kit. The project was developed and tested with Qt 6.12.1, MinGW 64-bit, on Windows.
